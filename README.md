@@ -19,7 +19,7 @@ Run them in order. Each one reads what the previous one saved to your team's Mod
 - A [Modal](https://modal.com/) account with GPU access.
 - A Modal Volume whose name starts with `trem2-runs` and is unique to your team, e.g. `trem2-runs-teamA`. Attach the **same** Volume in all three notebooks. Step 0 of notebook 1 explains how.
 
-The Modal compatible design and scoring tools come from [biomodals](https://github.com/hgbrian/biomodals). The notebooks clone a patched fork, [ashley-gin/biomodals](https://github.com/ashley-gin/biomodals), which fixes several tools so they run end to end. Leave `GITHUB_USER` set to `ashley-gin`.
+The Modal-compatible design and scoring tools come from [biomodals](https://github.com/hgbrian/biomodals). The notebooks clone a patched fork, [ashley-gin/biomodals](https://github.com/ashley-gin/biomodals), which fixes several tools so they run end to end. Leave `GITHUB_USER` set to `ashley-gin`.
 
 ## Using these outside the course
 
