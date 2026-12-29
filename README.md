@@ -1,6 +1,6 @@
 # 20.420 Binder Design Hackathon
 
-Course notebooks for the MIT 20.420 TREM2 binder design hackathon. Teams design protein binders against TREM2, score them independently, screen them for developability, and assemble a final set of designs for experimental testing by [Adaptyv](https://www.adaptyvbio.com/).
+Course notebooks for the MIT 20.420 TREM2 binder design hackathon. Teams design protein binders (de novo and scaffold) against TREM2, score them independently, screen them for developability, and assemble a final set of designs for experimental testing by [Adaptyv Bio](https://www.adaptyvbio.com/).
 
 The notebooks are written for [Modal Notebooks](https://modal.com/docs/guide/notebooks), with all GPU work running on Modal.
 
